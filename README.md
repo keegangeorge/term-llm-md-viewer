@@ -4,6 +4,10 @@ A [term-llm](https://github.com/term-llm/term-llm) web UI extension that opens l
 
 It works with Hub-rebased links too (e.g. `/node/<id>/files/notes.md`), and it picks up your theme's colors and fonts, including [Varnish](https://github.com/keegangeorge/term-llm-varnish).
 
+![A markdown file open in the side panel next to the chat that linked it](.github/panel.png)
+
+_Fictional chat and document on a throwaway server, stock term-llm UI._
+
 ## Install
 
 Run this on the machine that serves your term-llm web UI, as the same user:
