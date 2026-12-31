@@ -13,6 +13,12 @@ _Fictional chat and document on a throwaway server, stock term-llm UI._
 Run this on the machine that serves your term-llm web UI, as the same user:
 
 ```bash
+term-llm extensions install md-viewer
+```
+
+On term-llm versions before 0.9.172, use the full GitHub source instead:
+
+```bash
 term-llm extensions install keegangeorge/term-llm-md-viewer
 ```
 
@@ -32,4 +38,4 @@ This is a trusted JavaScript extension, not a sandbox. The file is fetched from 
 
 ## License
 
-[MIT](LICENSE). marked is MIT and DOMPurify is Apache 2.0 / MPL 2.0; their licenses are in `vendor/`.
+[MIT](LICENSE). [marked](vendor/marked.LICENSE.txt) is MIT and [DOMPurify](vendor/dompurify.LICENSE.txt) is Apache 2.0 / MPL 2.0.
